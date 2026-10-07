@@ -1,0 +1,43 @@
+{
+  "name": "rendered-prose-lint",
+  "version": "0.1.0",
+  "description": "Post-build prose gates for static sites: paragraph and run density, heading wayfinding, link text that names its destination, em-dash spacing, and phrase rules — checked on the rendered HTML, where frontmatter, data files and templates finally meet.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "prose",
+    "lint",
+    "static-site",
+    "astro",
+    "eleventy",
+    "readability",
+    "typography"
+  ],
+  "bin": {
+    "rendered-prose-lint": "./src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "bun test tests",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "jsdom": "^28.0.0",
+    "tinyglobby": "^0.2.14"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.14",
+    "@types/jsdom": "^27.0.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "bun": ">=1.2"
+  }
+}
