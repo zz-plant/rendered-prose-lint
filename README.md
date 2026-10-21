@@ -103,7 +103,7 @@ rendered-prose-lint voice --report     # list every hit, exit 0
 A texture map:
 
 ```
-/writing/the-official-record-is-late/  (1037w)
+/essays/an-example-post/  (1037w)
   ├─────────────────────────────
   │ ███ 23w
   │ ████████ 61w

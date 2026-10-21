@@ -2,7 +2,16 @@
   "name": "rendered-prose-lint",
   "version": "0.1.0",
   "description": "Post-build prose gates for static sites: paragraph and run density, heading wayfinding, link text that names its destination, em-dash spacing, and phrase rules — checked on the rendered HTML, where frontmatter, data files and templates finally meet.",
+  "author": "Kanav Jain (https://kanav.net)",
   "license": "MIT",
+  "homepage": "https://github.com/zz-plant/rendered-prose-lint#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zz-plant/rendered-prose-lint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zz-plant/rendered-prose-lint/issues"
+  },
   "type": "module",
   "keywords": [
     "prose",
@@ -11,13 +20,15 @@
     "astro",
     "eleventy",
     "readability",
-    "typography"
+    "typography",
+    "bun"
   ],
   "bin": {
     "rendered-prose-lint": "./src/cli.ts"
   },
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./package.json": "./package.json"
   },
   "files": [
     "src",
@@ -26,7 +37,8 @@
   ],
   "scripts": {
     "test": "bun test tests",
-    "typecheck": "tsc -p tsconfig.json --noEmit"
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "bun test tests && bun run typecheck"
   },
   "dependencies": {
     "jsdom": "^28.0.0",
@@ -39,5 +51,8 @@
   },
   "engines": {
     "bun": ">=1.2"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
