@@ -24,8 +24,10 @@ files is the failure mode these exist to catch.
 ## Install
 
 ```sh
-bun add -d rendered-prose-lint
+bun add -d github:zz-plant/rendered-prose-lint#main
 ```
+
+This installs from GitHub, because the package isn't on npm yet.
 
 Runs under [Bun](https://bun.sh); parses HTML with jsdom.
 
