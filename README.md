@@ -19,10 +19,10 @@ Two commands, one config:
   pipeline curls them.
 
 <p align="center">
-  <img src="docs/readme/density.svg" alt="A looping terminal clip of rendered-prose-lint on its own README: the density check fails on one paragraph of 100 words, over the limit of 90, and the map marks that paragraph as a slab between shorter ones" width="664">
+  <img src="docs/readme/checks.svg" alt="A looping terminal clip of rendered-prose-lint on a sample page. 1: the density check fails on a paragraph of 118 words, over the limit of 90. 2: the map marks that paragraph as a slab. 3: the voice check fails on a Read more link that points at the case studies" width="664">
 </p>
 
-The tool on this README, as GitHub rendered it on December 29, 2026. It found one paragraph over its own limit.
+A run on a small sample page: one paragraph too long to read comfortably, and one link that doesn't say where it goes.
 
 Both exit 1 when they scanned nothing. A gate that reports green because it checked no
 files is the failure mode these exist to catch.
@@ -124,9 +124,11 @@ A texture map:
 `<p>`s in the same container with no landing between them accumulate into a run; `li` and
 `dd` are checked for slab length but do not accumulate, since a bullet or a term already
 breaks the texture. Two paragraphs in different containers (two cards in a grid) are not
-one wall. A `<dt>` is a landing for wayfinding, because a definition list signposts a
-record as well as an `h3` would. Prose inside `figure`, `blockquote`, `details`, `table`
-and `aside` is a different reading mode and is not counted.
+one wall.
+
+A `<dt>` is a landing for wayfinding, because a definition list signposts a record as well
+as an `h3` would. Prose inside `figure`, `blockquote`, `details`, `table` and `aside` is a
+different reading mode and is not counted.
 
 **Phrases** match at a word start, case-insensitively, as stems: `organis` matches
 _organise_ and _organisation_; a hyphen matches a hyphen or a space. Each list has a name
