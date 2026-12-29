@@ -18,6 +18,12 @@ Two commands, one config:
   text that has to name where it goes, and straight apostrophes in source where the
   pipeline curls them.
 
+<p align="center">
+  <img src="docs/readme/density.svg" alt="A looping terminal clip of rendered-prose-lint on its own README: the density check fails on one paragraph of 100 words, over the limit of 90, and the map marks that paragraph as a slab between shorter ones" width="664">
+</p>
+
+The tool on this README, as GitHub rendered it on December 29, 2026. It found one paragraph over its own limit.
+
 Both exit 1 when they scanned nothing. A gate that reports green because it checked no
 files is the failure mode these exist to catch.
 
